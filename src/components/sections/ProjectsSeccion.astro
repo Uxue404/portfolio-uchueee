@@ -1,0 +1,17 @@
+---
+import AdavecProject from "../../assets/images/adavec.jpeg"
+import CardProject from "../common/CardProject.astro";
+import {PROJECTS_DATA} from "../../data/projectData";
+---
+<h2 class="text-2xl font-bold text-black pl-4">Proyectos</h2>
+<div class="w-full h-auto grid grid-cols-1 md:grid-cols-2 gap-4">
+    {
+        PROJECTS_DATA.map((project) => (
+            <CardProject description={project.description}
+                         skills={project.skills}
+                         title={project.title} />
+        ))
+    }
+
+
+</div>

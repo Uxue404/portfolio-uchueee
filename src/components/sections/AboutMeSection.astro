@@ -1,0 +1,12 @@
+---
+import {CardData} from "../../data/aboutme";
+import {cardData} from "../../data/aboutme";
+import Card from "../common/Card.astro";
+---
+<section class="w-full justify-center flex flex-col md:flex-row gap-4">
+    {
+        cardData.map((card: CardData) => {
+            return <Card title={card.title} Icon={card.Icon} description={card.description}/>
+        })
+    }
+</section>

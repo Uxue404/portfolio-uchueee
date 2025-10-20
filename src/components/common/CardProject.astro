@@ -1,0 +1,66 @@
+---
+import ExternalIcon from '../../assets/icons/external-link.svg'
+import Badge from "./Badge.astro";
+import Button from "./Button.astro";
+interface Props {
+    title: string,
+    description: string,
+    skills: string[]
+}
+
+const {
+    title, description,  skills = []
+} = Astro.props
+
+---
+<article class="bg-white rounded-lg w-full h-full card-layered-shadow card-hover-lift flex flex-col overflow-hidden group ">
+    <!-- Header -->
+    <div class="border-b border-gray-200 px-6 py-4 header-subtle-bg flex justify-between">
+        <h3 class="font-semibold text-base text-black tracking-tight">
+            {title}
+        </h3>
+
+    </div>
+
+    <!-- Description -->
+    <div class="px-6 py-5 flex-grow">
+        <p class="text-sm text-gray-600 leading-relaxed">
+            {description}
+        </p>
+    </div>
+
+    <div class="flex justify-between items-center px-6 py-3 mb-2">
+        {skills.length > 0 && (
+                <div class="flex flex-wrap gap-2">
+                    {skills.map((skill: string) => (
+                            <Badge title={skill} />
+                    ))}
+                </div>
+        )}
+        <div class="opacity-100 md:opacity-0 group-hover:opacity-100 transition duration-200 ease-out">
+            <Button variant="primary" >Saber más</Button>
+        </div>
+
+    </div>
+</article>
+
+<style>
+    /* Hover lift para las cards (compatible con card-layered-shadow) */
+    .card-hover-lift:hover {
+        transform: translateY(-4px);
+        box-shadow:
+                0 0 0 1px rgba(0, 0, 0, 0.05),
+                10px 10px 0px 0px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Fondo sutil para el header */
+    .header-subtle-bg {
+        background: linear-gradient(to bottom, rgba(0, 0, 0, 0.01), transparent);
+    }
+
+    /* Prevenir overflow en textos largos */
+    p {
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+</style>

@@ -1,0 +1,36 @@
+---
+interface Props {
+    variant? : 'primary' | 'secondary' | 'url'
+    Icon? : any
+}
+
+const { variant = 'primary', Icon} = Astro.props;
+
+const baseClasses = 'group relative inline-flex items-center justify-center text-sm px-4 py-1 font-light rounded-xs transition duration-150 ease-in-out hover:cursor-pointer'
+let typeClasses = ''
+
+switch (variant) {
+    case 'primary':
+        typeClasses = 'text-white bg-black ring-1 ring-black'
+        break
+
+    case 'secondary':
+        typeClasses = 'text-black bg-white ring-1 ring-gray-400'
+        break
+
+    case 'url':
+        typeClasses = 'text-black bg-white'
+        break
+}
+
+const allClasses = `${baseClasses} ${typeClasses}`
+---
+<button type="button" class={allClasses} {...Astro.props}>
+    <slot />
+    {Icon && (
+            <span class="ml-0 group-hover:ml-2 w-0 group-hover:w-4 transition-all duration-300 ease-in-out overflow-hidden"
+                  aria-hidden="true">
+                <Icon class="size-full" />
+            </span>
+    )}
+</button>
