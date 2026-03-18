@@ -1,15 +1,15 @@
 ---
-import ExternalIcon from '../../assets/icons/external-link.svg'
 import Badge from "./Badge.astro";
 import Button from "./Button.astro";
 interface Props {
     title: string,
     description: string,
-    skills: string[]
+    skills: string[],
+    link?: string
 }
 
 const {
-    title, description,  skills = []
+    title, description,  skills = [], link
 } = Astro.props
 
 ---
@@ -37,9 +37,13 @@ const {
                     ))}
                 </div>
         )}
-        <div class="opacity-100 md:opacity-0 group-hover:opacity-100 transition duration-200 ease-out">
-            <Button variant="primary" >Saber más</Button>
-        </div>
+
+        {link && (
+                <div class="opacity-100 md:opacity-0 group-hover:opacity-100 transition duration-200 ease-out">
+                    <Button variant="primary" link={link} >Saber más</Button>
+                </div>
+        )}
+
 
     </div>
 </article>

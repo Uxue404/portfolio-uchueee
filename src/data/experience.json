@@ -1,18 +1,7 @@
 [
   {
-    "company": "TriadaDev (Freelance)",
-    "role": "Desarrollador Front-end y Analista de Requerimientos",
-    "period": "2025 - Actualidad",
-    "details": [
-      "Lidero el desarrollo Front-end junto a un equipo de tres, enfocándome en soluciones para clientes de transporte (ej: Adavec / Asobens Transportes).",
-      "Realizo el análisis inicial de requerimientos y flujos de pantalla (UX/UI) a través de reuniones directas con el cliente, asegurando la correcta identificación de necesidades.",
-      "Responsable de transformar los requerimientos funcionales en maquetas integradas."
-    ],
-    "technologies": ["Angular", "RxJS", "PrimeNg", "Figma"]
-  },
-  {
     "company": "Corporativo Emeth (Consultora de Software)",
-    "role": "Desarrollador Front-end",
+    "role": "Desarrollador Frontend",
     "period": "2024 - Actualidad",
     "details": [
       "Desarrollo e integración de funcionalidades Front-end para un proyecto del sector educativo, siguiendo metodologías ágiles (sprints).",
@@ -20,5 +9,15 @@
       "Responsable de refactorización de lógica, corrección de bugs y mantenimiento de mis casos de uso asignados."
     ],
     "technologies": ["Angular", "RxJS", "Figma"]
+  },
+  {
+    "company": "TriadaDev (Freelance)",
+    "role": "Desarrollador Front-end y Analista de Requerimientos",
+    "details": [
+      "Lidero el desarrollo Front-end junto a un equipo de tres, enfocándome en soluciones para clientes de transporte (ej: Adavec / Asobens Transportes).",
+      "Realizo el análisis inicial de requerimientos y flujos de pantalla (UX/UI) a través de reuniones directas con el cliente, asegurando la correcta identificación de necesidades.",
+      "Responsable de transformar los requerimientos funcionales en maquetas integradas."
+    ],
+    "technologies": ["Angular", "RxJS", "PrimeNg", "Figma"]
   }
 ]

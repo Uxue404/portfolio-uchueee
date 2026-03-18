@@ -9,7 +9,9 @@ import {PROJECTS_DATA} from "../../data/projectData";
         PROJECTS_DATA.map((project) => (
             <CardProject description={project.description}
                          skills={project.skills}
-                         title={project.title} />
+                         title={project.title}
+                         link={project.link}
+            />
         ))
     }
 
